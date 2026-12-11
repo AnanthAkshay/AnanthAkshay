@@ -58,4 +58,4 @@
 
 ---
 
-![GitHub Stats](https://ghstats.dev/api/card?username=AnanthAkshay)
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=AnanthAkshay)](https://github.com/stats-organization/github-stats-extended)
